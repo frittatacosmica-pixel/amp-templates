@@ -1,0 +1,14 @@
+[
+  {
+    "Name": "Firestorm",
+    "Author": "FrittataCosmica",
+    "Description": "Dedicated Server for Firestorm (Totem Arts)",
+    "URL": "https://firestorm.gg",
+    "ConfigRoot": "firestorm.kvp",
+    "DisplayImageSource": "steam:0",
+    "OS": 3,
+    "Arch": 3,
+    "MinAMPVersion": "2.4.5.4",
+    "AppConfigId": "firestorm"
+  }
+]
