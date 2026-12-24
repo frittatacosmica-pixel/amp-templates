@@ -1,0 +1,22 @@
+[
+  {
+    "ConfigFile": "UDKGame/Config/UDKGame.ini",
+    "AutoMap": false,
+    "ConfigType": "ini",
+    "ConfigFormat": "{0}={1}",
+    "Subsections": [
+      {
+        "Heading": "Engine.GameReplicationInfo",
+        "SettingMappings": {
+          "ServerName": "ServerName"
+        }
+      },
+      {
+        "Heading": "Engine.GameInfo",
+        "SettingMappings": {
+          "MaxPlayers": "MaxPlayers"
+        }
+      }
+    ]
+  }
+]
