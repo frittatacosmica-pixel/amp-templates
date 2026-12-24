@@ -1,0 +1,18 @@
+Meta.Author=Community
+Meta.Description=Dedicated Server for Firestorm (Totem Arts)
+Meta.DisplayName=Firestorm
+Meta.EndpointURIFormat=udp://{0}:{1}
+Meta.OS=3
+Meta.URL=https://firestorm.gg
+App.DisplayName=Firestorm
+App.ApplicationName=Firestorm
+App.BaseDirectory=./firestorm/
+App.ExecutableWin=Binaries\Win64\UDK.exe
+App.ExecutableLinux=/usr/bin/xvfb-run
+App.CommandLineArgs=server "{{MapName}}?maxplayers={{MaxPlayers}}" -port={{$ApplicationPort1}} -log
+App.LinuxCommandLineArgs=-a -s "-screen 0 1024x768x24" wine Binaries/Win64/UDK.exe server "{{MapName}}?maxplayers={{MaxPlayers}}" -port={{$ApplicationPort1}} -log
+App.ExitMethod=1
+App.ExitString=exit
+App.AdminMethod=STDIO
+App.WorkingDir=
+App.SupportsUpdates=False
