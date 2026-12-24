@@ -16,6 +16,42 @@
         "SettingMappings": {
           "MaxPlayers": "MaxPlayers"
         }
+      },
+      {
+        "Heading": "Engine.AccessControl",
+        "SettingMappings": {
+          "AdminPassword": "AdminPassword",
+          "GamePassword": "GamePassword"
+        }
+      }
+    ]
+  },
+  {
+    "ConfigFile": "UDKGame/Config/UDKRenegadeX.ini",
+    "AutoMap": false,
+    "ConfigType": "ini",
+    "ConfigFormat": "{0}={1}",
+    "Subsections": [
+      {
+        "Heading": "TibSun_Game.TS_Game",
+        "SettingMappings": {
+          "InitialCredits": "InitialCredits",
+          "NetWait": "NetWait",
+          "MapVoteTime": "MapVoteTime",
+          "RecentMapsToExclude": "RecentMapsToExclude",
+          "TeamMode": "TeamMode",
+          "bAutoBalancerEnabled": "bAutoBalancerEnabled",
+          "bFixedMapRotation": "bFixedMapRotation",
+          "MaxMapVoteSize": "MaxMapVoteSize"
+        }
+      },
+      {
+        "Heading": "TibSun_Game.TS_Game_Conquest",
+        "SettingMappings": {
+          "BaseTicketGoal": "BaseTicketGoal",
+          "bSuddenDeathEnabled": "bSuddenDeathEnabled",
+          "MaxServerUptime": "MaxServerUptime"
+        }
       }
     ]
   }
