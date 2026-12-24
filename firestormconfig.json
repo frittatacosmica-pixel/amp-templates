@@ -1,0 +1,46 @@
+[
+  {
+    "DisplayName": "Nome del Server",
+    "Category": "Firestorm:stadia_controller",
+    "Subcategory": "Impostazioni Server:settings:1",
+    "Description": "Il nome pubblico del server mostrato nella lista.",
+    "Keywords": "name,servername,nome",
+    "FieldName": "ServerName",
+    "InputType": "text",
+    "ParamFieldName": "ServerName",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "Phoenix Community | US Central",
+    "Placeholder": "Phoenix Community | US Central",
+    "Required": true
+  },
+  {
+    "DisplayName": "Mappa Iniziale",
+    "Category": "Firestorm:stadia_controller",
+    "Subcategory": "Impostazioni Server:settings:1",
+    "Description": "Nome della mappa da caricare all'avvio del server (es. CQ-Rift).",
+    "Keywords": "map,mappa",
+    "FieldName": "MapName",
+    "InputType": "text",
+    "ParamFieldName": "MapName",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "CQ-Rift",
+    "Placeholder": "CQ-Rift",
+    "Required": true
+  },
+  {
+    "DisplayName": "Giocatori Massimi",
+    "Category": "Firestorm:stadia_controller",
+    "Subcategory": "Impostazioni Server:settings:1",
+    "Description": "Numero massimo di giocatori contemporanei sul server.",
+    "Keywords": "players,maxplayers,slot",
+    "FieldName": "MaxPlayers",
+    "InputType": "number",
+    "MinValue": "2",
+    "MaxValue": "64",
+    "ParamFieldName": "MaxPlayers",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "48",
+    "Placeholder": "48",
+    "Required": true
+  }
+]
