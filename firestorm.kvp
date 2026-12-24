@@ -1,9 +1,11 @@
-Meta.Author=Community
+Meta.Author=FrittataCosmica
 Meta.Description=Dedicated Server for Firestorm (Totem Arts)
 Meta.DisplayName=Firestorm
 Meta.EndpointURIFormat=udp://{0}:{1}
 Meta.OS=3
 Meta.URL=https://firestorm.gg
+Meta.AppConfigId=firestorm
+Meta.DisplayImageSource=internal:Generic
 App.DisplayName=Firestorm
 App.ApplicationName=Firestorm
 App.BaseDirectory=./firestorm/
