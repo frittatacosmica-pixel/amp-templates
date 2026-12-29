@@ -11,21 +11,33 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "Phoenix Community | EU",
     "Placeholder": "Phoenix Community | EU",
-    "Required": true
+    "Required": true,
+    "Hidden": false
   },
   {
     "DisplayName": "Mappa Iniziale",
     "Category": "Firestorm:stadia_controller",
     "Subcategory": "Generale e Accesso:settings:1",
-    "Description": "Mappa iniziale (es. CQ-Phoenix, CQ-Rift, CQ-Pharaoh, CQ-Wasteland, CQ-ScrinSite, CQ-Snofall, CQ-StormPoint, CQ-Fissure).",
+    "Description": "Mappa da caricare all’avvio. Seleziona una mappa disponibile.",
     "Keywords": "map,mappa",
     "FieldName": "MapName",
-    "InputType": "text",
+    "InputType": "enum",
     "ParamFieldName": "MapName",
     "IncludeInCommandLine": false,
     "DefaultValue": "CQ-Phoenix",
     "Placeholder": "CQ-Phoenix",
-    "Required": true
+    "Required": true,
+    "Hidden": false,
+    "EnumValues": {
+      "CQ-Phoenix": "CQ-Phoenix",
+      "CQ-Rift": "CQ-Rift",
+      "CQ-Pharaoh": "CQ-Pharaoh",
+      "CQ-Wasteland": "CQ-Wasteland",
+      "CQ-ScrinSite": "CQ-ScrinSite",
+      "CQ-Snofall": "CQ-Snofall",
+      "CQ-StormPoint": "CQ-StormPoint",
+      "CQ-Fissure": "CQ-Fissure"
+    }
   },
   {
     "DisplayName": "Giocatori Massimi",
@@ -41,21 +53,23 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "48",
     "Placeholder": "48",
-    "Required": true
+    "Required": true,
+    "Hidden": false
   },
   {
     "DisplayName": "Password Admin",
     "Category": "Firestorm:stadia_controller",
     "Subcategory": "Generale e Accesso:settings:1",
-    "Description": "Password obbligatoria per accedere come amministratore in gioco e gestire il server.",
+    "Description": "Genera o imposta la password amministratore prima di avviare il server. Non condividerla.",
     "Keywords": "admin,password,adminpassword",
     "FieldName": "AdminPassword",
-    "InputType": "password",
+    "InputType": "RandomPassword",
     "ParamFieldName": "AdminPassword",
     "IncludeInCommandLine": false,
     "DefaultValue": "",
     "Placeholder": "Imposta una password admin",
-    "Required": true
+    "Required": true,
+    "Hidden": false
   },
   {
     "DisplayName": "Password del Server (Opzionale)",
@@ -69,7 +83,8 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "",
     "Placeholder": "Lascia vuoto per server pubblico",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Crediti Iniziali",
@@ -84,7 +99,8 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "200",
     "Placeholder": "200",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Attesa Inizio Partita (Secondi)",
@@ -99,7 +115,8 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "60",
     "Placeholder": "60",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Modalità Selezione Squadre",
@@ -121,7 +138,8 @@
       "5": "5 - Scelta libera dei giocatori",
       "6": "6 - Mescolamento casuale (Default)"
     },
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Bilanciamento Automatico Squadre",
@@ -138,7 +156,8 @@
       "True": "True",
       "False": "False"
     },
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Rotazione Mappe Fissa (Disattiva Voto)",
@@ -155,7 +174,8 @@
       "True": "True",
       "False": "False"
     },
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Tempo Votazione Mappa (Secondi)",
@@ -170,7 +190,8 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "60",
     "Placeholder": "60",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Mappe Recenti Escluse dal Voto",
@@ -185,7 +206,8 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "2",
     "Placeholder": "2",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Numero Mappe Votabili",
@@ -200,7 +222,8 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "4",
     "Placeholder": "4",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Obiettivo Ticket (Conquest)",
@@ -215,7 +238,8 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "100",
     "Placeholder": "100",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Sudden Death Abilitato",
@@ -232,7 +256,8 @@
       "True": "True",
       "False": "False"
     },
-    "Required": false
+    "Required": false,
+    "Hidden": false
   },
   {
     "DisplayName": "Uptime Massimo Mappa (Secondi)",
@@ -247,6 +272,7 @@
     "IncludeInCommandLine": false,
     "DefaultValue": "500000",
     "Placeholder": "500000",
-    "Required": false
+    "Required": false,
+    "Hidden": false
   }
 ]
