@@ -3,12 +3,12 @@
     "Name": "Firestorm",
     "Author": "FrittataCosmica",
     "Description": "Dedicated Server for Firestorm (Totem Arts)",
-    "URL": "https://firestorm.gg",
+    "URL": "https://totemarts.games/games/firestorm/",
     "ConfigRoot": "firestorm.kvp",
-    "DisplayImageSource": "steam:0",
+    "DisplayImageSource": "",
     "OS": 3,
     "Arch": 3,
     "MinAMPVersion": "2.4.5.4",
-    "AppConfigId": "firestorm"
+    "AppConfigId": "a8f4c12e-9b3d-4e7a-8c5f-1d2e3f4a5b6c"
   }
 ]
