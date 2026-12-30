@@ -274,5 +274,59 @@
     "Placeholder": "500000",
     "Required": false,
     "Hidden": false
+  },
+  {
+    "DisplayName": "Disattiva i bot",
+    "Category": "Firestorm:stadia_controller",
+    "Subcategory": "Bot (sperimentale):smart_toy:5",
+    "Description": "Se attivo, impedisce la presenza dei bot in Conquest. Sperimentale: non garantisce la creazione dei bot quando disattivato.",
+    "Keywords": "bot,bots,ai,conquest",
+    "FieldName": "bBotsDisabled",
+    "InputType": "checkbox",
+    "ParamFieldName": "TibSun_Game.TS_Game_Conquest.bBotsDisabled",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "False",
+    "EnumValues": {
+      "True": "True",
+      "False": "False"
+    },
+    "Required": false,
+    "Hidden": false
+  },
+  {
+    "DisplayName": "Disattiva votazioni per i bot",
+    "Category": "Firestorm:stadia_controller",
+    "Subcategory": "Bot (sperimentale):smart_toy:5",
+    "Description": "Se attivo, impedisce le votazioni per i bot in Conquest, se supportate.",
+    "Keywords": "bot,bots,ai,conquest",
+    "FieldName": "bBotVotesDisabled",
+    "InputType": "checkbox",
+    "ParamFieldName": "TibSun_Game.TS_Game_Conquest.bBotVotesDisabled",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "False",
+    "EnumValues": {
+      "True": "True",
+      "False": "False"
+    },
+    "Required": false,
+    "Hidden": false
+  },
+  {
+    "DisplayName": "Riempimento automatico con bot",
+    "Category": "Firestorm:stadia_controller",
+    "Subcategory": "Bot (sperimentale):smart_toy:5",
+    "Description": "Richiede il riempimento automatico in Conquest, se implementato dal gioco. Non imposta il numero di bot.",
+    "Keywords": "bot,bots,ai,conquest",
+    "FieldName": "bFillSpaceWithBots",
+    "InputType": "checkbox",
+    "ParamFieldName": "TibSun_Game.TS_Game_Conquest.bFillSpaceWithBots",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "True",
+    "EnumValues": {
+      "True": "True",
+      "False": "False"
+    },
+    "Required": false,
+    "Hidden": false
   }
 ]
