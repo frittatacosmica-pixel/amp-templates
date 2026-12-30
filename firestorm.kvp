@@ -7,7 +7,7 @@ Meta.Arch=x86_64
 Meta.AarchSupport=Unknown
 Meta.URL=https://totemarts.games/games/firestorm/
 Meta.AppConfigId=a8f4c12e-9b3d-4e7a-8c5f-1d2e3f4a5b6c
-Meta.ConfigVersion=6
+Meta.ConfigVersion=7
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.DisplayImageSource=
@@ -28,7 +28,7 @@ App.ExecutableLinux=/usr/bin/python3
 App.WorkingDir=.
 App.LinuxCommandLineArgs=-u firestorm-amp-launch.py
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} --port {{$ApplicationPort1}} --map "{{MapName}}?maxplayers={{MaxPlayers}}?GDIBotCount={{GDIBotCount}}?NODBotCount={{NODBotCount}}?GDIDifficulty={{GDIDifficulty}}?NODDifficulty={{NODDifficulty}}"
+App.CommandLineArgs={{$PlatformArgs}} --port {{$ApplicationPort1}} --autofill-target {{AutoFillTarget}} --map "{{MapName}}?maxplayers={{MaxPlayers}}?GDIBotCount={{GDIBotCount}}?NODBotCount={{NODBotCount}}?GDIDifficulty={{GDIDifficulty}}?NODDifficulty={{NODDifficulty}}"
 App.AppSettings={}
 App.EnvironmentVariables={"WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64"}
 App.UseLinuxIOREDIR=False
