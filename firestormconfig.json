@@ -396,5 +396,22 @@
     "Placeholder": "4",
     "Required": true,
     "Hidden": false
+  },
+  {
+    "DisplayName": "Quota dinamica (giocatori + bot)",
+    "Category": "Firestorm:stadia_controller",
+    "Subcategory": "Bot e IA:smart_toy:5",
+    "Description": "0 = disattivata. Imposta il totale desiderato di giocatori e bot. Richiede RCON e riempimento nativo disattivato. Lascia uno slot libero.",
+    "Keywords": "bot,autofill,quota",
+    "FieldName": "AutoFillTarget",
+    "InputType": "number",
+    "MinValue": "0",
+    "MaxValue": "64",
+    "ParamFieldName": "AutoFillTarget",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "0",
+    "Placeholder": "0",
+    "Required": true,
+    "Hidden": false
   }
 ]
