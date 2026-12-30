@@ -7,7 +7,7 @@ Meta.Arch=x86_64
 Meta.AarchSupport=Unknown
 Meta.URL=https://totemarts.games/games/firestorm/
 Meta.AppConfigId=a8f4c12e-9b3d-4e7a-8c5f-1d2e3f4a5b6c
-Meta.ConfigVersion=4
+Meta.ConfigVersion=5
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.DisplayImageSource=
@@ -28,7 +28,7 @@ App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=.
 App.LinuxCommandLineArgs=-a -s "-screen 0 1024x768x24" /usr/bin/wine Binaries/Win64/UDK.exe
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} server "{{MapName}}?maxplayers={{MaxPlayers}}" -port={{$ApplicationPort1}} -log
+App.CommandLineArgs={{$PlatformArgs}} server "{{MapName}}?maxplayers={{MaxPlayers}}?GDIBotCount={{GDIBotCount}}?NODBotCount={{NODBotCount}}?GDIDifficulty={{GDIDifficulty}}?NODDifficulty={{NODDifficulty}}" -port={{$ApplicationPort1}} -log
 App.AppSettings={}
 App.EnvironmentVariables={"WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64"}
 App.UseLinuxIOREDIR=False
