@@ -312,10 +312,10 @@
     "Hidden": false
   },
   {
-    "DisplayName": "Riempimento automatico con bot",
+    "DisplayName": "Riempimento automatico nativo (sperimentale)",
     "Category": "Firestorm:stadia_controller",
     "Subcategory": "Bot e IA:smart_toy:5",
-    "Description": "Richiede il riempimento automatico in Conquest, se supportato. Non controlla i bot iniziali impostati nei campi sottostanti.",
+    "Description": "Dipende dal minimo di giocatori definito dalla mappa. Non funzionante nella prova di Firestorm; non è una quota dinamica. Usa i conteggi iniziali GDI/NOD.",
     "Keywords": "bot,bots,ai,conquest",
     "FieldName": "bFillSpaceWithBots",
     "InputType": "checkbox",
